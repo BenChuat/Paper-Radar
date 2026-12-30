@@ -4,11 +4,11 @@
   <a href="https://paper.benchuat.cn:9696/"><b>Try the web reader</b></a> · <a href="https://paper.benchuat.cn:9696/app"><b>Get Android</b></a> · <a href="docs/guide-en.md">User guide</a> · <a href="mailto:chuatben@gmail.com">Partnerships</a> · <a href="README.md">简体中文</a>
 </p>
 
-**Paper Radar** translates English papers into Chinese, explains figures and tables, and produces AI reading reports. Upload a PDF or pick a paper from the library. Start on the web and continue on Android at the same paragraph.
+**Paper Radar** translates English papers into Chinese, explains figures and tables, and produces AI reading reports. Upload a PDF or pick a paper from the library. Start on the web and continue on Android at the same paragraph. When it’s time to present, open a shared deck right in your browser.
 
 New here? [Open the Background section of irAE-GPT](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4). No account or upload required.
 
-Web demos: [Upload a PDF](https://paper.benchuat.cn:9696/app#upload) · [Translate](https://paper.benchuat.cn:9696/app#reading) · [Explore figures](https://paper.benchuat.cn:9696/app#figures) · [Read a report](https://paper.benchuat.cn:9696/app#report)
+Web demos: [Upload a PDF](https://paper.benchuat.cn:9696/app#upload) · [Translate](https://paper.benchuat.cn:9696/app#reading) · [Explore figures](https://paper.benchuat.cn:9696/app#figures) · [Read a report](https://paper.benchuat.cn:9696/app#report) · [Present slides](https://paper.benchuat.cn:9696/app#meeting)
 
 ## Start with your own PDF
 
@@ -78,6 +78,23 @@ Open Analysis, then move from the **Take-aways** to the assumptions behind them 
 
 [Start at Take-aways →](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=summary#analysis-8)
 
+## Present slides with the speaker notes in sync
+
+Open a saved deck under **05 组会汇报** and start the slideshow. Watch the Chinese speaker notes switch from the research challenges to the overall framework as the slide changes. Keep them beside the slides on desktop or underneath in a mobile browser.
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/app#meeting">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/meeting-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/meeting-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/meeting-phone.webp">
+      <img src="assets/meeting-web.webp" alt="Web demo: open the lung CT deck, start presenting, turn pages and follow the Chinese speaker notes" width="100%">
+    </picture>
+  </a>
+</p>
+
+[Open the example deck →](https://paper.benchuat.cn:9696/paper/4041?section=presentation#presentation)　Sign in to present or download the PPTX. Slide generation is in closed testing.
+
 ## Start on the web, continue on Android
 
 <p align="center">
@@ -86,7 +103,7 @@ Open Analysis, then move from the **Take-aways** to the assumptions behind them 
   <img src="assets/android-figures.webp" width="31%" alt="Figure 1 with its original caption and Chinese explanation">
 </p>
 
-Choose tap-to-translate in the Android reader or press and hold a paragraph to highlight it or add a note. Sign in with the same account to sync reading progress, favorites and annotations. For lab meetings, you can open available presentations, read the speaker notes and download PPTX files. Slide generation is in closed testing.
+Choose tap-to-translate in the Android reader or press and hold a paragraph to highlight it or add a note. Sign in with the same account to sync reading progress, favorites and annotations.
 
 **[Get the latest Android app from the official site →](https://paper.benchuat.cn:9696/app)** · Android 8.0+. Scan the QR code on desktop or download on your phone. To update in the app, choose 我的 → 检查更新. On iPhone and iPad, use the web reader.
 

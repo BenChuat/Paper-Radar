@@ -26,6 +26,14 @@
 - [Explore Figure 1](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=figures#analysis-asset-fig-1): open the magnifier, double-click a detail, then compare the figure and its inputs with the explanation. [Watch the figure demo](https://paper.benchuat.cn:9696/app#figures)
 - [Start at Take-aways](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=summary#analysis-8): compare the findings with the weakest assumption and a one-week reproduction plan. Inferences and proposed reproduction steps are not the authors’ own findings. [Watch the report demo](https://paper.benchuat.cn:9696/app#report)
 
+## Present an existing slide deck
+
+[Watch the web demo](https://paper.benchuat.cn:9696/app#meeting) · [Open the example deck after signing in](https://paper.benchuat.cn:9696/paper/4041?section=presentation#presentation)
+
+1. In the web library, filter for papers with slides. Open **05 组会汇报**, select a saved presentation and choose **开始演示**. There is no need to generate another deck.
+2. On desktop, use the arrow keys to change slides. Press `P` to open the speaker notes, then choose **固定到侧栏** to dock them beside the slides. The notes follow the current slide.
+3. In a mobile browser, tap **打开演讲稿** and choose **固定到下方**. Swipe left on the slide to advance or right to go back. Use A− / A+ to resize the notes.
+
 ## Switch devices
 
 Use the same account on both devices. Pause briefly after reading to let progress sync, then resume from your history. If a paper has multiple analyses, check which version you are reading. Favorites, progress and notes are tied to your account.

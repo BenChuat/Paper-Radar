@@ -4,11 +4,11 @@
   <a href="https://paper.benchuat.cn:9696/"><b>官网试读</b></a>　·　<a href="https://paper.benchuat.cn:9696/app"><b>安卓下载</b></a>　·　<a href="docs/guide.md">使用指南</a>　·　<a href="mailto:chuatben@gmail.com">商业合作</a>　·　<a href="README_EN.md">English</a>
 </p>
 
-**Paper Radar** 是一个能翻译全文、解读图表、生成精读报告的在线文献库。上传自己想读的 PDF，或从今日推荐里挑一篇。电脑上读到哪一段，手机就从哪一段继续。
+**Paper Radar** 是一个能翻译全文、解读图表、生成精读报告的在线文献库。上传自己想读的 PDF，或从今日推荐里挑一篇。电脑上读到哪一段，手机就从哪一段继续。准备组会时，打开已有 PPT 就能在网页上放映。
 
 第一次来？直接打开 [irAE-GPT 的研究背景](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)，不用注册，也不用上传论文。
 
-官网操作实录：[上传 PDF](https://paper.benchuat.cn:9696/app#upload) · [双语阅读](https://paper.benchuat.cn:9696/app#reading) · [图表分析](https://paper.benchuat.cn:9696/app#figures) · [精读报告](https://paper.benchuat.cn:9696/app#report)
+官网操作实录：[上传 PDF](https://paper.benchuat.cn:9696/app#upload) · [双语阅读](https://paper.benchuat.cn:9696/app#reading) · [图表分析](https://paper.benchuat.cn:9696/app#figures) · [精读报告](https://paper.benchuat.cn:9696/app#report) · [组会放映](https://paper.benchuat.cn:9696/app#meeting)
 
 ## 把自己的 PDF 放进文献库
 
@@ -78,6 +78,23 @@
 
 [从 Take-aways 开始读 →](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=summary#analysis-8)
 
+## 一边放 PPT，一边看中文讲稿
+
+在论文的「05 组会汇报」选一份已有 PPT，点「开始演示」。从研究挑战翻到整体框架，中文讲稿也跟着换页。电脑上把讲稿固定在侧栏，手机浏览器里放到幻灯片下方。
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/app#meeting">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/meeting-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/meeting-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/meeting-phone.webp">
+      <img src="assets/meeting-web.webp" alt="网页实录：打开肺部 CT 论文已有的组会 PPT，开始演示、连续翻页，查看随页面切换的中文演讲稿" width="100%">
+    </picture>
+  </a>
+</p>
+
+[打开这份组会 PPT →](https://paper.benchuat.cn:9696/paper/4041?section=presentation#presentation)　登录后即可放映或下载 PPTX。自动生成汇报仍在内测。
+
 ## 电脑上精读，手机上接着看
 
 <p align="center">
@@ -86,7 +103,7 @@
   <img src="assets/android-figures.webp" width="31%" alt="图表分析 · 原图、图题和中文解读">
 </p>
 
-在安卓 App 的「对照」中可选择点按翻译，长按段落就能高亮、写笔记。登录同一个账号，网页和手机同步进度、收藏和标注。准备组会时，可以逐页看已有汇报的演讲备注，下载 PPTX。自动生成汇报仍在内测。
+在安卓 App 的「对照」中可选择点按翻译，长按段落就能高亮、写笔记。登录同一个账号，网页和手机同步进度、收藏和标注。
 
 **[前往官网下载最新版 Android App →](https://paper.benchuat.cn:9696/app)**　Android 8.0+ · 电脑扫码或手机直接下载。已安装可在「我的 → 检查更新」升级。iPhone 和 iPad 可使用网页版。
 
