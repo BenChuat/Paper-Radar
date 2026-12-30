@@ -1,4 +1,4 @@
-[![Paper Radar · Your bilingual library, on the go. Native Android home and reader showing the same paper.](assets/cover-en.png)](https://paper.benchuat.cn:9696/)
+[![Paper Radar · Your bilingual library, on the go. Native Android home and reader showing the same paper.](assets/cover-en.webp)](https://paper.benchuat.cn:9696/)
 
 <p align="center">
   <a href="https://paper.benchuat.cn:9696/"><b>Try the web reader</b></a> · <a href="https://paper.benchuat.cn:9696/app"><b>Get Android</b></a> · <a href="docs/guide-en.md">User guide</a> · <a href="mailto:chuatben@gmail.com">Partnerships</a> · <a href="README.md">简体中文</a>
@@ -8,42 +8,80 @@
 
 New here? [Open the Background section of irAE-GPT](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4). No account or upload required.
 
-## A whole paragraph or just one word
+## Start with your own PDF
+
+[Sign in and upload a paper](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport). Choose the full workflow, leave figure analysis checked, then start the analysis. The web app verifies the PDF before queuing it. You can also request just the translation, figure analysis or reading report.
 
 <p align="center">
-  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=agent&amp;section=bilingual#article-section-4">
+  <a href="https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/paragraph.png">
-      <source media="(max-width: 600px)" srcset="assets/reading-phone.gif">
-      <img src="assets/reading-web.gif" alt="Switch from the English Background to Chinese, then select inhibitor to see the definition" width="100%">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/upload-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/upload-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/upload-phone.webp">
+      <img src="assets/upload-web.webp" alt="Select irAE-GPT.pdf, submit it with figure analysis enabled, then watch verification and queue status" width="100%">
     </picture>
   </a>
 </p>
 
-**Double-click a paragraph.** In the web reader, choose Paragraph mode, then double-click to see the Chinese translation. Double-click again to return to the original. In a mobile browser, open the reading menu, select Paragraph mode, and tap 译 beside the text.
+A new analysis reserves one credit. If it ultimately fails, that credit is returned. Upload only documents you can share. The following demos use existing results for **irAE-GPT**, which you can read without signing in or spending a credit.
 
-**Look up a word.** Switch to Word mode and select `inhibitor` for the pronunciation, part of speech and Chinese definitions, including 抑制剂.
+## A whole paragraph or just one word
 
-## From PDF to reading report
+Double-click a paragraph to switch to Chinese and again to restore the original. On mobile web, tap 译 next to the passage. Switch to Word mode and select `inhibitor` to see its pronunciation and Chinese definitions.
 
-[Sign in to upload a PDF](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport). Choose the full workflow with figure analysis enabled, then confirm. You can also request an individual step.
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=agent&amp;section=bilingual#article-section-4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/reading-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/reading-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/reading-phone.webp">
+      <img src="assets/reading-web.webp" alt="Translate the Background paragraph, restore the original and look up inhibitor" width="100%">
+    </picture>
+  </a>
+</p>
 
-Explore the results on the same public paper:
+[Try the bilingual reader →](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)
 
-| Question | Read without an account |
-| --- | --- |
-| How do the authors frame their research question? | [Bilingual text](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4) · Compare the background and methods with the original. |
-| Can you compare Table 2's per-patient results with Table 3's per-note results? | [Figures and tables](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=figures#figures) · Check the units and definitions against the original tables. |
-| What could you reproduce in a week? | [Reading report](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=summary#summary) · Review the takeaways, fragile assumptions and a minimal reproduction plan. |
+## Compare the figure with its explanation
 
-Reading existing results does not use credits. A new analysis reserves a credit on confirmation, returned if it ultimately fails. Upload only papers you can share. Check claims against the original before citing them.
+What does the model see besides the patient note? Open Figures, enable the magnifier and double-click the input panel in Figure 1. Scroll down to see how the medication list, event list and synonyms fit into the prompt.
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=automation&amp;section=figures#analysis-asset-fig-1">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/figures-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/figures-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/figures-phone.webp">
+      <img src="assets/figures-web.webp" alt="Open the figures tab from the abstract, zoom in on Figure 1 and read the explanation below" width="100%">
+    </picture>
+  </a>
+</p>
+
+[Explore Figure 1 →](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=figures#analysis-asset-fig-1)
+
+## What would you reproduce in one week?
+
+Open Analysis, then move from the **Take-aways** to the assumptions behind them and a proposed one-week reproduction plan. The report distinguishes what the authors wrote from inferences and unresolved questions. Check the source before citing a claim.
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=automation&amp;section=summary#analysis-8">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/report-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/report-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/report-phone.webp">
+      <img src="assets/report-web.webp" alt="Read the research question, takeaways, weakest assumptions and one-week reproduction plan" width="100%">
+    </picture>
+  </a>
+</p>
+
+[Start at Take-aways →](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=summary#analysis-8)
 
 ## Start on the web, continue on Android
 
 <p align="center">
-  <img src="assets/android.png" width="31%" alt="Year, journal rank and the first figure">
-  <img src="assets/reader.png" width="31%" alt="Bilingual reader with text and display controls">
-  <img src="assets/figures.png" width="31%" alt="Figure 1 with its original caption and Chinese explanation">
+  <img src="assets/android-home.webp" width="31%" alt="Year, journal rank and the first figure">
+  <img src="assets/android-reader.webp" width="31%" alt="Bilingual reader with text and display controls">
+  <img src="assets/android-figures.webp" width="31%" alt="Figure 1 with its original caption and Chinese explanation">
 </p>
 
 Choose tap-to-translate in the Android reader or press and hold a paragraph to highlight it or add a note. Sign in with the same account to sync reading progress, favorites and annotations. For lab meetings, you can open available presentations, read the speaker notes and download PPTX files. Slide generation is in closed testing.

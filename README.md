@@ -1,4 +1,4 @@
-[![Paper Radar · 随身的双语文献库。安卓首页展示期刊分区和论文首图，阅读器显示同一篇论文的双语全文。](assets/cover-zh.png)](https://paper.benchuat.cn:9696/)
+[![Paper Radar · 随身的双语文献库。安卓首页展示期刊分区和论文首图，阅读器显示同一篇论文的双语全文。](assets/cover-zh.webp)](https://paper.benchuat.cn:9696/)
 
 <p align="center">
   <a href="https://paper.benchuat.cn:9696/"><b>官网试读</b></a>　·　<a href="https://paper.benchuat.cn:9696/app"><b>安卓下载</b></a>　·　<a href="docs/guide.md">使用指南</a>　·　<a href="mailto:chuatben@gmail.com">商业合作</a>　·　<a href="README_EN.md">English</a>
@@ -8,42 +8,80 @@
 
 第一次来？直接打开 [irAE-GPT 的研究背景](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)，不用注册，也不用上传论文。
 
-## 一段英文，读到哪里译到哪里
+## 把自己的 PDF 放进文献库
+
+在网页[登录并上传论文](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport)，选择「一键全流程入库」，保留图表分析选项，点「大模型分析」。校验通过后，任务进入队列。只缺翻译、图表或报告？也可以单做一项。
 
 <p align="center">
-  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=agent&amp;section=bilingual#article-section-4">
+  <a href="https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/paragraph.png">
-      <source media="(max-width: 600px)" srcset="assets/reading-phone.gif">
-      <img src="assets/reading-web.gif" alt="网页实录：翻译 Background 段落，恢复原文，再选中 inhibitor 查看中文释义" width="100%">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/upload-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/upload-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/upload-phone.webp">
+      <img src="assets/upload-web.webp" alt="上传实录：选择 irAE-GPT.pdf，保留图表选项，提交并查看校验和排队进度" width="100%">
     </picture>
   </a>
 </p>
 
-**双击译段。** 在网页「双语全文」中选「段落翻译」，双击英文段落，译文原位展开。再双击一次恢复原文，前后段落不变。手机网页点「目录与翻译」切换模式，再点段旁的「译」。
+新分析会预留 1 次论文分析次数，最终失败自动返还。请只上传有权分享的文献。下面用已分析的 **irAE-GPT** 演示阅读，不登录也能试，阅读不扣次数。
 
-**划词查词。** 只想知道 `inhibitor` 是什么意思？切到「划词翻译」，选中这个词，就能在原句旁看到音标、词性和“抑制剂”等释义。
+## 一段英文，读到哪里译到哪里
 
-## 从 PDF 到精读报告
+**双击译段，划词查词。** 在「段落翻译」里双击看中文，再双击恢复原文。手机网页点段旁的「译」。只想查一个词？切到「划词翻译」，选中 `inhibitor` 就能在原文旁看到音标和释义。
 
-[登录并上传 PDF](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport)，选择「一键全流程入库」，勾选图表分析，确认提交大模型分析。也可以只做其中一项。
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=agent&amp;section=bilingual#article-section-4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/reading-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/reading-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/reading-phone.webp">
+      <img src="assets/reading-web.webp" alt="双语阅读实录：将研究背景切换为中文、恢复英文，再选中 inhibitor 查看释义" width="100%">
+    </picture>
+  </a>
+</p>
 
-先拿同一篇论文试试看：
+[试读双语全文 →](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)
 
-| 想弄明白的问题 | 免登录查看 |
-| --- | --- |
-| 作者为什么要研究这个问题？ | [双语全文](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4) · 对照研究背景与方法，逐段核对。 |
-| 表 2 按患者、表 3 按病历评估，两个结果能直接比吗？ | [图表分析](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=figures#figures) · 对照原图和解读，核对指标的对象和含义。 |
-| 如果只有一周，先复现哪一步？ | [精读报告](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=summary#summary) · 从核心结论、薄弱假设读到最小复现方案。 |
+## 放大原图，对照中文解读
 
-阅读已有结果不消耗分析次数。新任务确认提交时会预留次数，最终失败自动返还。请只上传有权分享的文献；引用数据或结论前请核对原文。
+除了病历，模型还读到了什么？打开「图表分析」，点放大镜，再双击图 1 的输入栏。往下读，看看药物清单、事件清单和同义词表分别用在哪里。
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=automation&amp;section=figures#analysis-asset-fig-1">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/figures-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/figures-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/figures-phone.webp">
+      <img src="assets/figures-web.webp" alt="图表分析实录：从摘要进入图表，放大图 1 的输入栏，再对照中文解读" width="100%">
+    </picture>
+  </a>
+</p>
+
+[查看图 1 和解读 →](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=figures#analysis-asset-fig-1)
+
+## 只有一周，先复现什么？
+
+打开「精读分析」，从 **Take-aways** 看核心结论，接着读**最脆弱假设**和**一周最小复现**。报告区分原文结论、推断和不确定的内容。复现建议不是作者已完成的实验，引用前请核对原文。
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=automation&amp;section=summary#analysis-8">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/report-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/report-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/report-phone.webp">
+      <img src="assets/report-web.webp" alt="精读报告实录：浏览研究问题、Take-aways、最脆弱假设和一周最小复现" width="100%">
+    </picture>
+  </a>
+</p>
+
+[从 Take-aways 开始读 →](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=summary#analysis-8)
 
 ## 电脑上精读，手机上接着看
 
 <p align="center">
-  <img src="assets/android.png" width="31%" alt="今日推荐 · 发表年份、期刊分区和原文首图">
-  <img src="assets/reader.png" width="31%" alt="双语全文 · 对照阅读和笔记">
-  <img src="assets/figures.png" width="31%" alt="图表分析 · 原图、图题和中文解读">
+  <img src="assets/android-home.webp" width="31%" alt="今日推荐 · 发表年份、期刊分区和原文首图">
+  <img src="assets/android-reader.webp" width="31%" alt="双语全文 · 对照阅读和笔记">
+  <img src="assets/android-figures.webp" width="31%" alt="图表分析 · 原图、图题和中文解读">
 </p>
 
 在安卓 App 的「对照」中可选择点按翻译，长按段落就能高亮、写笔记。登录同一个账号，网页和手机同步进度、收藏和标注。准备组会时，可以逐页看已有汇报的演讲备注，下载 PPTX。自动生成汇报仍在内测。

@@ -13,15 +13,18 @@
 | Web dictionary | Choose Word mode, then select `inhibitor` for a definition. |
 | Android app | Under 双语全文 → 对照 choose bilingual, English, Chinese or tap-to-translate. Sign in and long-press a passage to highlight it or add a note. |
 
-[Paragraph screenshot](../assets/paragraph.png) · [Dictionary screenshot](../assets/dictionary.png) · [Figure example](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=figures#figures) · [Reading report](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=summary#summary)
+[Translation demo](https://paper.benchuat.cn:9696/app#reading) · [Paragraph screenshot](../assets/paragraph.png) · [Dictionary screenshot](../assets/dictionary.png)
 
 ## Analyze a PDF
 
 1. [Sign in and open the upload page](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport) or use the + button in the Android app. Choose a PDF you have permission to share.
-2. Verify the title. For translation, figure explanations and a reading report, choose the full workflow and keep figure analysis enabled. You can also request just one step.
-3. Check for existing results and review the credit prompt. Existing results cost no credits to read. Confirming a new analysis reserves a credit, returned if the task ultimately fails. Track progress in the task list.
+2. For the full web workflow, select the PDF and keep figure analysis enabled. Check the file and credit notice before starting model analysis. Validation comes first, then the task enters the queue. If results already exist, choose the steps you need when prompted. [Watch the upload](https://paper.benchuat.cn:9696/app#upload)
+3. Track progress in the task list. Reading existing results costs no credits. Submitting a new analysis reserves a credit, returned if the task ultimately fails.
 
-Compare interpretations with the original figures, column headings, units and definitions. Inferences and proposed reproduction steps are not the authors’ own findings.
+## Read a report alongside the figures
+
+- [Explore Figure 1](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=figures#analysis-asset-fig-1): open the magnifier, double-click a detail, then compare the figure and its inputs with the explanation. [Watch the figure demo](https://paper.benchuat.cn:9696/app#figures)
+- [Start at Take-aways](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=summary#analysis-8): compare the findings with the weakest assumption and a one-week reproduction plan. Inferences and proposed reproduction steps are not the authors’ own findings. [Watch the report demo](https://paper.benchuat.cn:9696/app#report)
 
 ## Switch devices
 

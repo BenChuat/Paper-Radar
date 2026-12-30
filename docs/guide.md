@@ -13,15 +13,18 @@
 | 网页查生词 | 选择「划词翻译」，选中 `inhibitor` 就能查看释义。 |
 | 安卓 App 阅读 | 打开「双语全文 → 对照」，选择中英对照、英文原文、中文译文或点按翻译。登录后长按段落可高亮或记笔记。 |
 
-[段落翻译截图](../assets/paragraph.png) · [划词截图](../assets/dictionary.png) · [图表分析示例](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=figures#figures) · [精读报告示例](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=summary#summary)
+[看翻译实录](https://paper.benchuat.cn:9696/app#reading) · [段落翻译截图](../assets/paragraph.png) · [划词截图](../assets/dictionary.png)
 
 ## 上传和分析
 
 1. 网页[登录并打开入库页](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport)，或在 App 点「＋」从本机选择 PDF。只上传有权分享的文献。
-2. 校验后确认题名。选全流程可一起处理双语全文、图表和精读报告，网页要保留图表分析选项。只缺一项时可单独选择。
-3. 确认前检查已有成果和次数提示。阅读已发布成果不扣次数；普通用户提交新分析会预留次数，最终失败会返还。可在入库任务中查看进度。
+2. 在网页「一键全流程入库」中选择 PDF，保留图表分析选项。检查文件和次数提示，点击「大模型分析」；通过校验后，任务会进入队列。已有部分成果时按提示选择需要处理的步骤。[看上传实录](https://paper.benchuat.cn:9696/app#upload)
+3. 可在入库任务中查看进度。阅读已发布的成果不扣次数；普通用户提交新分析会预留次数，最终失败自动返还。
 
-查看结论时，先看原图、表头、单位和作者定义。报告中的推断和复现建议不等于论文原文结论。
+## 对照原图读报告
+
+- [放大图 1](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=figures#analysis-asset-fig-1)：点放大镜，双击图中细节，再回到中文解读，核对图例和输入信息。[看图表实录](https://paper.benchuat.cn:9696/app#figures)
+- [从 Take-aways 开始读](https://paper.benchuat.cn:9696/paper/20173?variant=automation&section=summary#analysis-8)：先看结论，再看最脆弱假设和一周最小复现。报告中的推断和复现建议不等于论文原文结论。[看精读实录](https://paper.benchuat.cn:9696/app#report)
 
 ## 换设备继续读
 
