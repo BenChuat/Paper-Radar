@@ -1,0 +1,22 @@
+name: "问题反馈 · Bug report"
+description: "报告使用中遇到的异常。"
+body:
+  - type: markdown
+    attributes:
+      value: "这里的内容可能公开。请勿填写账号密码、令牌、私人笔记或未公开论文。Never post secrets or unpublished material."
+  - type: input
+    attributes:
+      label: "使用环境 / Environment"
+      placeholder: "网页浏览器或 App 版本、手机型号与系统版本"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "复现步骤和预期结果 / Steps and expected result"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "实际结果 / Actual result"
+    validations:
+      required: true
