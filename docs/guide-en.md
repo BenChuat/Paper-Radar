@@ -1,0 +1,37 @@
+# Paper Radar user guide
+
+[Project home](../README_EN.md) · [简体中文](guide.md) · [Official download](https://paper.benchuat.cn:9696/app)
+
+## Try a paper without signing in
+
+[Open the example paper](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4) and start at **Background**.
+
+| Where | How to read |
+| --- | --- |
+| Desktop browser | Choose Paragraph mode. Double-click the paragraph to see Chinese and again to restore the original. You can also use the button beside the text. |
+| Mobile browser | Open the reading menu to select a translation mode. Tap 译 for Chinese or 原 for the original. |
+| Web dictionary | Choose Word mode, then select `inhibitor` for a definition. |
+| Android app | Under 双语全文 → 对照 choose bilingual, English, Chinese or tap-to-translate. Sign in and long-press a passage to highlight it or add a note. |
+
+[Paragraph screenshot](../assets/paragraph.png) · [Dictionary screenshot](../assets/dictionary.png) · [Figure example](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=figures#figures) · [Reading report](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=summary#summary)
+
+## Analyze a PDF
+
+1. [Sign in and open the upload page](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport) or use the + button in the Android app. Choose a PDF you have permission to share.
+2. Verify the title. For translation, figure explanations and a reading report, choose the full workflow and keep figure analysis enabled. You can also request just one step.
+3. Check for existing results and review the credit prompt. Existing results cost no credits to read. Confirming a new analysis reserves a credit, returned if the task ultimately fails. Track progress in the task list.
+
+Compare interpretations with the original figures, column headings, units and definitions. Inferences and proposed reproduction steps are not the authors’ own findings.
+
+## Switch devices
+
+Use the same account on both devices. Pause briefly after reading to let progress sync, then resume from your history. If a paper has multiple analyses, check which version you are reading. Favorites, progress and notes are tied to your account.
+
+<a id="install"></a>
+## Install and update
+
+- The [official download page](https://paper.benchuat.cn:9696/app) shows the current version, size and SHA-256. Scan the QR code on a computer or download directly on Android 8.0+. On iPhone and iPad, use the web reader.
+- Confirm installation in the system installer. Check for updates on the sign-in screen or under 我的 → 检查更新. If prompted after an upgrade, sign back in to your original account.
+- If verification fails, return to the official page and compare checksums for the **same version**. Do not bypass failed checks or install untrusted files.
+
+[Release notes](../CHANGELOG.md) · [Feedback](https://github.com/BenChuat/Paper-Radar/issues/new/choose) · [Private reports](../SECURITY.md)

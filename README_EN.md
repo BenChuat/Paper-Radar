@@ -1,62 +1,61 @@
-<div align="center">
-  <img src="assets/brand.svg" alt="" width="64">
-  <h1>Paper Radar</h1>
-  <p><strong>An online research library that translates papers, explains figures and prepares AI reading reports.</strong></p>
-  <p>Upload your own PDF or pick a paper from the library. Start on the web and continue on Android at the same paragraph.</p>
-  <p><a href="https://paper.benchuat.cn:9696/"><b>Read without signing in</b></a> · <a href="https://paper.benchuat.cn:9696/app"><b>Get the latest Android app</b></a> · <a href="mailto:chuatben@gmail.com">Partnerships</a> · <a href="README.md">简体中文</a></p>
-</div>
+[![Paper Radar · Your bilingual library, on the go. Native Android home and reader showing the same paper.](assets/cover-en.png)](https://paper.benchuat.cn:9696/)
 
-## Translate a paragraph or look up a single word
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/"><b>Try the web reader</b></a> · <a href="https://paper.benchuat.cn:9696/app"><b>Get Android</b></a> · <a href="docs/guide-en.md">User guide</a> · <a href="mailto:chuatben@gmail.com">Partnerships</a> · <a href="README.md">简体中文</a>
+</p>
 
-**Double-click a paragraph.** In the web reader, choose Full Text → Paragraph. Double-click to read that paragraph in Chinese, then double-click again to return to English. The rest of the paper stays in place.
+**Paper Radar** translates English papers into Chinese, explains figures and tables, and produces AI reading reports. Upload a PDF or pick a paper from the library. Start on the web and continue on Android at the same paragraph.
 
-[![The Background paragraph in Chinese with Methods still in English](assets/paragraph.png)](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)
+New here? [Open the Background section of irAE-GPT](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4). No account or upload required.
 
-**Select a word.** Switch to Word mode and highlight `inhibitor` to see its Chinese meaning, 抑制剂, right next to the sentence.
+## A whole paragraph or just one word
 
-[![An inline dictionary entry for inhibitor](assets/dictionary.png)](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/paper/20173?variant=agent&amp;section=bilingual#article-section-4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/paragraph.png">
+      <source media="(max-width: 600px)" srcset="assets/reading-phone.gif">
+      <img src="assets/reading-web.gif" alt="Switch from the English Background to Chinese, then select inhibitor to see the definition" width="100%">
+    </picture>
+  </a>
+</p>
 
-[Try both modes on a real paper →](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)
+**Double-click a paragraph.** In the web reader, choose Paragraph mode, then double-click to see the Chinese translation. Double-click again to return to the original. In a mobile browser, open the reading menu, select Paragraph mode, and tap 译 beside the text.
 
-## Bring your own PDF
+**Look up a word.** Switch to Word mode and select `inhibitor` for the pronunciation, part of speech and Chinese definitions, including 抑制剂.
 
-Sign in to [upload a PDF](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport) or choose a paper from the library. Submit a full AI analysis with figures enabled to get a Chinese translation, explanations of figures and tables, and a reading report. You can also request just one of these.
+## From PDF to reading report
 
-Explore **irAE-GPT** without uploading anything:
+[Sign in to upload a PDF](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport). Choose the full workflow with figure analysis enabled, then confirm. You can also request an individual step.
 
-| Question | Explore the paper |
+Explore the results on the same public paper:
+
+| Question | Read without an account |
 | --- | --- |
-| How did the authors frame the problem? | [Bilingual text](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4) · Compare the background and methods with the original wording. |
-| Why aren't these two tables directly comparable? | [Figures and tables](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=figures#figures) · Table 2 measures performance per patient, Table 3 per clinical note. Read each explanation alongside the original. |
-| What could I reproduce in a week? | [Reading report](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=summary#summary) · Review the takeaways, fragile assumptions and a minimal reproduction plan. |
+| How do the authors frame their research question? | [Bilingual text](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4) · Compare the background and methods with the original. |
+| Can you compare Table 2's per-patient results with Table 3's per-note results? | [Figures and tables](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=figures#figures) · Check the units and definitions against the original tables. |
+| What could you reproduce in a week? | [Reading report](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=summary#summary) · Review the takeaways, fragile assumptions and a minimal reproduction plan. |
 
-New analyses use account credits, which are returned if a job ultimately fails. Only upload papers you can share. Verify AI interpretations against the source before citing them.
+Reading existing results does not use credits. A new analysis reserves a credit on confirmation, returned if it ultimately fails. Upload only papers you can share. Check claims against the original before citing them.
 
 ## Start on the web, continue on Android
 
-Browse [today’s picks](https://paper.benchuat.cn:9696/) by year, venue and ranking. Sign in with the same account to sync progress, favorites, highlights and notes. On Android, tap to translate or long-press to annotate.
-
 <p align="center">
-  <img src="assets/android.png" width="35%" alt="Today's picks on Android">
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/reader.png" width="35%" alt="Native reader with bilingual display and notes">
+  <img src="assets/android.png" width="31%" alt="Year, journal rank and the first figure">
+  <img src="assets/reader.png" width="31%" alt="Bilingual reader with text and display controls">
+  <img src="assets/figures.png" width="31%" alt="Figure 1 with its original caption and Chinese explanation">
 </p>
 
-**[Get the latest Android version from the official site →](https://paper.benchuat.cn:9696/app)** · Android 8.0+ · Already installed? Check for updates under 我的 → 检查更新.
+Choose tap-to-translate in the Android reader or press and hold a paragraph to highlight it or add a note. Sign in with the same account to sync reading progress, favorites and annotations. For lab meetings, you can open available presentations, read the speaker notes and download PPTX files. Slide generation is in closed testing.
 
-Preparing for lab meeting? Sign in to browse available slides, read speaker notes and download PPTX files. Automated slide generation is in closed testing.
+**[Get the latest Android app from the official site →](https://paper.benchuat.cn:9696/app)** · Android 8.0+. Scan the QR code on desktop or download on your phone. To update in the app, choose 我的 → 检查更新. On iPhone and iPad, use the web reader.
 
-<details>
-<summary>Preview today's picks on the web</summary>
-
-[![Web edition with publication year and journal ranking](assets/web.png)](https://paper.benchuat.cn:9696/)
-
-</details>
+[Reading and analysis](docs/guide-en.md) · [Installation and updates](docs/guide-en.md#install) · [Release notes](CHANGELOG.md) · [Web preview](assets/web.png)
 
 ## Feedback and partnerships
 
-[Report a problem or suggest a feature](https://github.com/BenChuat/Paper-Radar/issues/new/choose). Remove personal details and never post unpublished papers, private notes, credentials or keys.
+[Report a bug](https://github.com/BenChuat/Paper-Radar/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/BenChuat/Paper-Radar/issues/new?template=feature.yml) · [Report a sensitive issue privately](SECURITY.md)
 
-For research collaborations, institutional deployment, integrations or commercial licensing, contact [chuatben@gmail.com](mailto:chuatben@gmail.com) with a brief description of your team and use case.
+For research collaborations, institutional deployment, integrations or commercial licensing, email [chuatben@gmail.com](mailto:chuatben@gmail.com) with a brief description of your team, use case and goals.
 
-This repository hosts product information, releases and feedback, not the source code of the service or app. [Rights notice](NOTICE.md)
+This repository hosts product information, guides, release notes and feedback, not the source code of the service or app. [Rights notice](NOTICE.md)
