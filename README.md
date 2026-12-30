@@ -8,6 +8,8 @@
 
 第一次来？直接打开 [irAE-GPT 的研究背景](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)，不用注册，也不用上传论文。
 
+官网操作实录：[上传 PDF](https://paper.benchuat.cn:9696/app#upload) · [双语阅读](https://paper.benchuat.cn:9696/app#reading) · [图表分析](https://paper.benchuat.cn:9696/app#figures) · [精读报告](https://paper.benchuat.cn:9696/app#report)
+
 ## 把自己的 PDF 放进文献库
 
 在网页[登录并上传论文](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport)，选择「一键全流程入库」，保留图表分析选项，点「大模型分析」。校验通过后，任务进入队列。只缺翻译、图表或报告？也可以单做一项。

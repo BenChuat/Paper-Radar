@@ -8,6 +8,8 @@
 
 New here? [Open the Background section of irAE-GPT](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4). No account or upload required.
 
+Web demos: [Upload a PDF](https://paper.benchuat.cn:9696/app#upload) · [Translate](https://paper.benchuat.cn:9696/app#reading) · [Explore figures](https://paper.benchuat.cn:9696/app#figures) · [Read a report](https://paper.benchuat.cn:9696/app#report)
+
 ## Start with your own PDF
 
 [Sign in and upload a paper](https://paper.benchuat.cn:9696/login?next=%2Fme%2Fimport). Choose the full workflow, leave figure analysis checked, then start the analysis. The web app verifies the PDF before queuing it. You can also request just the translation, figure analysis or reading report.
