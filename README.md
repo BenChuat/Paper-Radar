@@ -8,7 +8,37 @@
 
 第一次来？直接打开 [irAE-GPT 的研究背景](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4)，不用注册，也不用上传论文。
 
-官网操作实录：[上传 PDF](https://paper.benchuat.cn:9696/app#upload) · [双语阅读](https://paper.benchuat.cn:9696/app#reading) · [图表分析](https://paper.benchuat.cn:9696/app#figures) · [精读报告](https://paper.benchuat.cn:9696/app#report) · [组会放映](https://paper.benchuat.cn:9696/app#meeting)
+操作实录：[安卓阅读](https://paper.benchuat.cn:9696/app#android) · [跨端续读](https://paper.benchuat.cn:9696/app#sync) · [上传 PDF](https://paper.benchuat.cn:9696/app#upload) · [双语阅读](https://paper.benchuat.cn:9696/app#reading) · [图表分析](https://paper.benchuat.cn:9696/app#figures) · [精读报告](https://paper.benchuat.cn:9696/app#report) · [组会放映](https://paper.benchuat.cn:9696/app#meeting)
+
+## 在安卓上，点一下翻译，长按做笔记
+
+在「双语全文」底部点「对照」，选**点按翻译**。轻点英文段落，译文就出现在下方。长按这段原文，勾选高亮，记下想在组会上问的问题，点「保存并同步」。右上角的星标可以把论文收进书架的「收藏」。
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/app#android">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/native-app-still.webp">
+      <img src="assets/native-app.webp" width="310" alt="安卓 App 实录：点按翻译、长按高亮、写笔记并同步、点星标收藏">
+    </picture>
+  </a>
+</p>
+
+## 在手机上读到 39%，电脑上从哪儿接着读？
+
+在网页用同一个账号登录。「我的收藏」里已有这篇 **irAE-GPT**。从「阅读记录」打开 39% 的条目，回到第 3.2 节。点开高亮段落旁的笔记，刚才记的「多份病历如何汇总为患者级预测？」也在这里。
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/app#sync">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/sync-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/sync-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/sync-phone.webp">
+      <img src="assets/sync-web.webp" width="100%" alt="手机书架与网页阅读记录同为 39%，打开第 3.2 节，查看同一处高亮和段落笔记">
+    </picture>
+  </a>
+</p>
+
+[官网下载最新版 Android App →](https://paper.benchuat.cn:9696/app) · [放大看同步实录](https://paper.benchuat.cn:9696/app#sync)
 
 ## 把自己的 PDF 放进文献库
 
@@ -95,7 +125,7 @@
 
 [打开这份组会 PPT →](https://paper.benchuat.cn:9696/paper/4041?section=presentation#presentation)　登录后即可放映或下载 PPTX。自动生成汇报仍在内测。
 
-## 电脑上精读，手机上接着看
+## 安卓首页、双语全文与图表
 
 <p align="center">
   <img src="assets/android-home.webp" width="31%" alt="今日推荐 · 发表年份、期刊分区和原文首图">
@@ -103,7 +133,7 @@
   <img src="assets/android-figures.webp" width="31%" alt="图表分析 · 原图、图题和中文解读">
 </p>
 
-在安卓 App 的「对照」中可选择点按翻译，长按段落就能高亮、写笔记。登录同一个账号，网页和手机同步进度、收藏和标注。
+也可以从网页换回手机。打开「书架 → 最近阅读」，点论文继续读。
 
 **[前往官网下载最新版 Android App →](https://paper.benchuat.cn:9696/app)**　Android 8.0+ · 电脑扫码或手机直接下载。已安装可在「我的 → 检查更新」升级。iPhone 和 iPad 可使用网页版。
 

@@ -8,7 +8,37 @@
 
 New here? [Open the Background section of irAE-GPT](https://paper.benchuat.cn:9696/paper/20173?variant=agent&section=bilingual#article-section-4). No account or upload required.
 
-Web demos: [Upload a PDF](https://paper.benchuat.cn:9696/app#upload) · [Translate](https://paper.benchuat.cn:9696/app#reading) · [Explore figures](https://paper.benchuat.cn:9696/app#figures) · [Read a report](https://paper.benchuat.cn:9696/app#report) · [Present slides](https://paper.benchuat.cn:9696/app#meeting)
+Demos: [Android reader](https://paper.benchuat.cn:9696/app#android) · [Continue on the web](https://paper.benchuat.cn:9696/app#sync) · [Upload a PDF](https://paper.benchuat.cn:9696/app#upload) · [Translate](https://paper.benchuat.cn:9696/app#reading) · [Explore figures](https://paper.benchuat.cn:9696/app#figures) · [Read a report](https://paper.benchuat.cn:9696/app#report) · [Present slides](https://paper.benchuat.cn:9696/app#meeting)
+
+## Tap to translate. Press and hold to take a note.
+
+In the Android reader, tap **对照 → 点按翻译**, then tap a paragraph for Chinese right below the English. Press and hold the original to highlight it, type a question for your lab meeting and tap **保存并同步**. Tap the star to save the paper to Favorites.
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/app#android">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/native-app-still.webp">
+      <img src="assets/native-app.webp" width="310" alt="Android app: tap for a translation, long-press to highlight, save a note and star the paper">
+    </picture>
+  </a>
+</p>
+
+## At 39% on Android? Pick up at the same paragraph on the web.
+
+Sign in to the web reader with the same account. **irAE-GPT** is in Favorites. Open its 39% entry in Reading history to return to section 3.2. The highlighted paragraph still has the question saved on Android: how do you combine several clinical notes into one patient-level prediction?
+
+<p align="center">
+  <a href="https://paper.benchuat.cn:9696/app#sync">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/sync-phone-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/sync-web-still.webp">
+      <source media="(max-width: 600px)" srcset="assets/sync-phone.webp">
+      <img src="assets/sync-web.webp" width="100%" alt="The Android bookshelf and web history both show 39%. Open section 3.2 to see the same highlight and note.">
+    </picture>
+  </a>
+</p>
+
+[Get the latest Android app →](https://paper.benchuat.cn:9696/app) · [Watch the handoff in full size](https://paper.benchuat.cn:9696/app#sync)
 
 ## Start with your own PDF
 
@@ -95,7 +125,7 @@ Open a saved deck under **05 组会汇报** and start the slideshow. Watch the C
 
 [Open the example deck →](https://paper.benchuat.cn:9696/paper/4041?section=presentation#presentation)　Sign in to present or download the PPTX. Slide generation is in closed testing.
 
-## Start on the web, continue on Android
+## Android home, bilingual text and figures
 
 <p align="center">
   <img src="assets/android-home.webp" width="31%" alt="Year, journal rank and the first figure">
@@ -103,7 +133,7 @@ Open a saved deck under **05 组会汇报** and start the slideshow. Watch the C
   <img src="assets/android-figures.webp" width="31%" alt="Figure 1 with its original caption and Chinese explanation">
 </p>
 
-Choose tap-to-translate in the Android reader or press and hold a paragraph to highlight it or add a note. Sign in with the same account to sync reading progress, favorites and annotations.
+Going the other way? Open **书架 → 最近阅读** on Android and tap the paper to pick up where you left off.
 
 **[Get the latest Android app from the official site →](https://paper.benchuat.cn:9696/app)** · Android 8.0+. Scan the QR code on desktop or download on your phone. To update in the app, choose 我的 → 检查更新. On iPhone and iPad, use the web reader.
 

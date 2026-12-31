@@ -34,9 +34,20 @@
 2. On desktop, use the arrow keys to change slides. Press `P` to open the speaker notes, then choose **固定到侧栏** to dock them beside the slides. The notes follow the current slide.
 3. In a mobile browser, tap **打开演讲稿** and choose **固定到下方**. Swipe left on the slide to advance or right to go back. Use A− / A+ to resize the notes.
 
+## Read and annotate on Android
+
+1. In **双语全文**, tap the current reading mode in the bottom toolbar (initially **对照**). Choose **点按翻译**, then tap an English paragraph to reveal the Chinese translation below it.
+2. Once signed in, press and hold the original to open a paragraph note. Check **高亮这段原文**, type your question and tap **保存并同步**. Tap **查看段落笔记** to read or edit it later.
+3. Tap the star at the top to save the paper to **书架 → 收藏**. [Watch the Android app](https://paper.benchuat.cn:9696/app#android)
+
 ## Switch devices
 
-Use the same account on both devices. Pause briefly after reading to let progress sync, then resume from your history. If a paper has multiple analyses, check which version you are reading. Favorites, progress and notes are tied to your account.
+Sign in with the same account and pause briefly while online to allow the position to sync. If a paper has multiple analyses, check which version you are reading.
+
+- **Android → Web:** Open the paper from **我的 → 阅读记录** to return to your last passage. Select the note beside the highlight. Starred papers also appear in **我的收藏**.
+- **Web → Android:** Open **书架 → 最近阅读** and tap the paper to resume.
+
+[Watch the handoff](https://paper.benchuat.cn:9696/app#sync): at 39% in the example account, the web reader opens section 3.2 with the same note saved on Android.
 
 <a id="install"></a>
 ## Install and update
