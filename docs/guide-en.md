@@ -40,6 +40,14 @@
 2. Once signed in, press and hold the original to open a paragraph note. Check **高亮这段原文**, type your question and tap **保存并同步**. Tap **查看段落笔记** to read or edit it later.
 3. Tap the star at the top to save the paper to **书架 → 收藏**. [Watch the Android app](https://paper.benchuat.cn:9696/app#android)
 
+## Android figures, reports and rehearsals
+
+- **[Figures](https://paper.benchuat.cn:9696/app#android-figures)**: In **图表**, open Figure 1. Double-tap to zoom, drag to compare the fields and close the viewer to read the explanation.
+- **[Reports](https://paper.benchuat.cn:9696/app#android-report)**: In **精读**, tap **目录** at the bottom to jump between Take-aways, the most fragile assumptions and the one-week reproduction plan.
+- **[Rehearsals](https://paper.benchuat.cn:9696/app#android-meeting)**: Sign in and choose a paper with a shared presentation. Tap **组会 → 开始试讲**. Swipe left to advance, resize the notes with + / − and pause the timer to read the script.
+
+[Android app demos](android-demos-en.md) · [Web demos](web-demos-en.md)
+
 ## Switch devices
 
 Sign in with the same account and pause briefly while online to allow the position to sync. If a paper has multiple analyses, check which version you are reading.
